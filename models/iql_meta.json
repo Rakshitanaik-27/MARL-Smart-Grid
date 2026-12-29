@@ -1,0 +1,15 @@
+{
+  "algorithm": "IQL",
+  "episodes": 24000,
+  "alpha": "max(0.02, 0.2/visits^0.3)",
+  "gamma": 0.99,
+  "eps_start": 1.0,
+  "eps_end": 0.02,
+  "seed": 3,
+  "n_houses": 6,
+  "states": 300,
+  "actions": 5,
+  "states_visited_pct": 51.77777777777778,
+  "trained_at": "2026-11-30T07:40:09",
+  "train_seconds": 963.2
+}
